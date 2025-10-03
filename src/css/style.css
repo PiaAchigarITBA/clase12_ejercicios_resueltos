@@ -1,0 +1,117 @@
+/* Nav */
+nav{
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Ejercicio 1: TaskTracker */
+.todo-list {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border:1px solid white;
+  border-radius: 10px;
+  padding: 50px;
+  margin-bottom: 50px;
+}
+
+.add-todo {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-todo input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.todo-text {
+  text-align: left;
+  width: 100%;
+  cursor: pointer;
+  flex: 1;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+/* Ejercicio 2: Login Form */
+.registration-form {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 50%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.form-group input.error {
+  border-color: #ff4444;
+}
+
+.error-message {
+  color: #ff4444;
+  font-size: 0.8em;
+  margin-top: 5px;
+  display: block;
+}
+
+.success-message {
+  text-align: center;
+  padding: 40px;
+  border: 2px solid #4caf50;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+/*Ejercicio 3: Catálogo*/
+.catalogo{
+  border:1px solid white;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  margin: 50px auto;
+}
+.catalogo ul{
+  margin: 20px;;
+ text-align: left;
+  color:rgb(245, 173, 78);
+}
+.catalogoNoHay{
+  color:rgb(233, 101, 101);
+}
+.premium{
+  color:rgb(0, 255, 0);
+}
